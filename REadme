@@ -1,0 +1,61 @@
+<!-- 
+                    DAY 1- Profile-Cards
+                    * String Interpolation - -> done
+       * String Interpolation -> done
+       * Two-Way Data Binding -     * ngModel - [ngModel] — Two-way data binding
+Binds an input element to a property on the component. -> done
+       * tips:important things to remember - make sure to alway import correctly ,than be sensitivty to naming conc->
+       
+                    DAY 2- Counter App
+     * ngSwitch - -> done
+                           DAY 3- Todo List
+       * ngIf - *ngIf — Conditional rendering
+Shows or hides an element based on a condition.-> 
+
+
+
+
+
+
+            -> 
+       * ngFor -*ngFor — Looping through arrays
+Used to repeat an element for each item in a list. -> done
+  
+       * ngStyle - [ngStyle] — done
+Used to apply styles to an element dynamically. ->
+       * ngClass - [ngClass] — done
+Used to apply classes to an element dynamically. ->
+       * Event Binding - (click) —
+Binds an event to a method on the component. ->  
+
+
+
+       * ngIf - *ngIf — Conditional rendering
+Shows or hides an element based on a condition.-> done                -> 
+       * ngFor -*ngFor — Looping through arrays
+Used to repeat an element for each item in a list. -> done
+  
+       * ngStyle - [ngStyle] — Apply inline styles dynamically
+Binds to the style attribute of HTML using object notation.  ->Done
+
+       * ngClass -[ngClass] — Apply dynamic CSS classes
+Adds or removes classes conditionally. -> DONE
+
+       * ngTemplateOutlet -[ngTemplateOutlet] — Render a template manually
+Inserts a template into the DOM programmatically. ->
+
+       * ngTemplateOutletContext -[ngTemplateOutletContext] — Pass data into a template
+You can bind data (like let-item) into your outlet template. ->
+
+       * ngTemplateOutletProjectAs- ->
+
+       * ngTemplateOutletConsumers- ->
+
+       * ngTemplateOutletConsumersProjectAs- ->
+
+       * ngTemplateOutletConsumersProjectAsIs- ->
+
+       * ngTemplateOutletConsumersProjectAsIsAsync- ->
+
+       * ngTemplateOutletConsumersProjectAsIsAsyncWithSource- ->
+ -->
